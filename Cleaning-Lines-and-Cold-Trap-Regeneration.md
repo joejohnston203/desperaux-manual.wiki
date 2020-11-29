@@ -17,7 +17,7 @@ If there was a problem with the cooldown indicating dirty mix, such as a suspect
     * Allow to circulate as needed
       * If the mix was clean, circulate for at least 15 minutes
       * If the mix needs to be cleaned, circulate for at least 24 hours
-    * Open V26. Close V12 and V9. Collect all mixture in the tank.
+    * Ensure that V26 is open. Close V12 and V9. Collect all mixture in the tank.
     * Close Vm11. Turn off roughing pump NX20 and close all valves.
 
 # Cold Trap Regeneration (After every cooldown):
